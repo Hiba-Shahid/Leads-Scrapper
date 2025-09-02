@@ -1,0 +1,7 @@
+2025-09-02T17:37:41.874Z [INFO]: [32m✓ Connected to MongoDB[39m
+2025-09-02T17:37:57.337Z [INFO]: [34mNavigating to: https://www.google.com/maps/search/founder+in+United%20States[39m
+2025-09-02T17:37:57.796Z [ERROR]: [31mGoogle Maps scraping failed: net::ERR_NAME_NOT_RESOLVED at https://www.google.com/maps/search/founder+in+United%20States[39m
+2025-09-02T17:38:05.690Z [INFO]: [32m✓ Saved data to ./leads.xlsx[39m
+2025-09-02T17:44:57.836Z [INFO]: [32m✓ Connected to MongoDB[39m
+2025-09-02T17:44:59.273Z [INFO]: [34mNavigating to: https://www.google.com/maps/search/founders+in+Canada[39m
+2025-09-02T17:45:18.971Z [INFO]: [36mScrolling to load listings...[39m
